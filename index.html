@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- ЗАМЕНИТЕ: название и описание (их видно в поиске Яндекса и Google) -->
+  <title>Отделка и ремонт квартир в Томске — НАЗВАНИЕ</title>
+  <meta name="description" content="Плитка, штукатурка, шпаклёвка, обои, покраска и декоративная штукатурка в Томске. Примеры работ и расчёт стоимости.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ШАПКА: название и меню -->
+<header class="top">
+  <a class="logo" href="#top">НАЗВАНИЕ</a> <!-- ЗАМЕНИТЕ -->
+  <nav>
+    <a href="#services">Услуги</a>
+    <a href="#calc">Расчёт</a>
+    <a href="#portfolio">Работы</a>
+    <a href="#decor">Декор</a>
+    <a href="#about">О нас</a>
+    <a href="#contacts">Контакты</a>
+  </nav>
+</header>
+
+<main id="top">
+
+  <!-- ГЛАВНЫЙ ЭКРАН -->
+  <section class="hero" id="wall">
+    <div class="paint" id="paint"></div> <!-- слой краски: им «перекрашивается» стена -->
+    <div class="hero-inner">
+    <h1>Ремонт в Томске, который приятно показывать гостям</h1> <!-- ЗАМЕНИТЕ: главный заголовок -->
+    <p>Плитка, штукатурка, шпаклёвка, обои, покраска. Работаем только в Томске.</p> <!-- ЗАМЕНИТЕ -->
+    <p>Выберите цвет стены:</p>
+    <div class="swatches" id="swatches"></div> <!-- кружки цветов создаются в script.js -->
+    <div class="buttons">
+      <a class="btn" href="tel:+79990000000">Позвонить</a> <!-- ЗАМЕНИТЕ номер -->
+      <a class="btn ghost" href="https://wa.me/79990000000">WhatsApp</a> <!-- ЗАМЕНИТЕ номер (без + и пробелов) -->
+      <a class="btn ghost" href="https://t.me/username">Telegram</a> <!-- ЗАМЕНИТЕ имя пользователя -->
+    </div>
+    </div>
+
+    <!-- ДИВАН-ТАЛИСМАН: нарисован кодом (SVG). Цвет и поведение задаются в style.css и script.js -->
+    <div class="mascot">
+      <p class="bubble" id="bubble" aria-live="polite"></p>
+      <svg class="sofa" id="sofa" viewBox="0 0 220 165" role="button" tabindex="0" aria-label="Диван-талисман, нажмите, и он ответит">
+        <rect class="leg" x="34" y="130" width="16" height="26" rx="6"/>
+        <rect class="leg" x="170" y="130" width="16" height="26" rx="6"/>
+        <rect class="b" x="28" y="28" width="164" height="74" rx="28"/>
+        <rect class="b shade" x="18" y="86" width="184" height="50" rx="20"/>
+        <rect class="b" x="6" y="68" width="38" height="68" rx="17"/>
+        <rect class="b" x="176" y="68" width="38" height="68" rx="17"/>
+        <g class="wave"><rect class="b" x="190" y="40" width="16" height="50" rx="8"/><circle class="b" cx="198" cy="38" r="11"/></g>
+        <g class="eyes">
+          <circle cx="86" cy="62" r="15" fill="#fff"/><circle cx="134" cy="62" r="15" fill="#fff"/>
+          <circle class="pupil" cx="86" cy="62" r="6.5" fill="#15171a"/><circle class="pupil" cx="134" cy="62" r="6.5" fill="#15171a"/>
+        </g>
+        <path d="M96 86 Q110 98 124 86" fill="none" stroke="#15171a" stroke-width="4" stroke-linecap="round"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- УСЛУГИ И ЦЕНЫ: список создаётся автоматически из script.js -->
+  <section id="services">
+    <h2>Услуги и цены</h2>
+    <p class="note">Цены ориентировочные, точную стоимость назовём после осмотра.</p>
+    <div id="service-list" class="rows"></div>
+  </section>
+
+  <!-- КАЛЬКУЛЯТОР: тоже создаётся из script.js -->
+  <section id="calc" class="band yellow">
+    <h2>Примерный расчёт</h2>
+    <p class="note">Впишите площадь рядом с нужными работами.</p>
+    <div id="calc-rows" class="rows"></div>
+    <p class="total">Примерно: <strong id="total">0 ₽</strong></p>
+    <p class="note">Это не окончательная цена, а ориентир. Материалы считаются отдельно.</p> <!-- ЗАМЕНИТЕ, если у вас иначе -->
+  </section>
+
+  <!-- ПОРТФОЛИО: положите фото в папку images/ с такими же именами или поменяйте имена здесь -->
+  <section id="portfolio">
+    <h2>Наши работы</h2>
+    <div class="gallery">
+      <figure><img src="images/work1.jpg" alt="Плитка в ванной" loading="lazy"><figcaption>Плитка в ванной</figcaption></figure>
+      <figure><img src="images/work2.jpg" alt="Штукатурка стен" loading="lazy"><figcaption>Штукатурка стен</figcaption></figure>
+      <figure><img src="images/work3.jpg" alt="Покраска комнаты" loading="lazy"><figcaption>Покраска комнаты</figcaption></figure>
+      <figure><img src="images/work4.jpg" alt="Обои в спальне" loading="lazy"><figcaption>Обои в спальне</figcaption></figure>
+      <figure><img src="images/work5.jpg" alt="Косметический ремонт" loading="lazy"><figcaption>Косметический ремонт</figcaption></figure>
+      <figure><img src="images/work6.jpg" alt="Декоративная штукатурка" loading="lazy"><figcaption>Декоративная штукатурка</figcaption></figure>
+      <!-- Нужна ещё работа? Скопируйте любую строку <figure>…</figure> и поменяйте имя файла и подпись -->
+    </div>
+  </section>
+
+  <!-- ДЕКОРАТИВНАЯ ШТУКАТУРКА И ДИЗАЙН -->
+  <section id="decor" class="band pink">
+    <h2>Декоративная штукатурка и подбор отделки</h2>
+    <p>Делаем декоративную штукатурку. Помогу подобрать цвет, фактуру и сочетание материалов под ваш интерьер.</p> <!-- ЗАМЕНИТЕ: расскажите про себя и художественное образование -->
+    <p>Консультация по дизайну отделки: от 0 ₽.</p> <!-- ЗАМЕНИТЕ цену -->
+  </section>
+
+  <!-- О НАС -->
+  <section id="about">
+    <h2>О нас</h2>
+    <img class="portrait" src="images/team.jpg" alt="Наша команда"> <!-- ЗАМЕНИТЕ фото -->
+    <p>Меня зовут ИМЯ. Занимаюсь отделкой уже N лет вместе с отцом. Берём и небольшой косметический ремонт, и полный ремонт под ключ.</p> <!-- ЗАМЕНИТЕ -->
+  </section>
+
+  <!-- КОНТАКТЫ --> 
+  <section id="contacts" class="band blue">
+    <h2>Контакты</h2>
+    <p>Телефон: <a href="tel:+79990000000">+7 999 000-00-00</a></p> <!-- ЗАМЕНИТЕ -->
+    <p>Работаем в Томске, ежедневно с 9:00 до 20:00.</p> <!-- ЗАМЕНИТЕ -->
+    <div class="buttons">
+      <a class="btn" href="tel:+79990000000">Позвонить</a>
+      <a class="btn ghost" href="https://wa.me/79990000000">WhatsApp</a>
+      <a class="btn ghost" href="https://t.me/username">Telegram</a>
+      <a class="btn ghost" href="https://t.me/channel_name">Telegram-канал</a> <!-- ЗАМЕНИТЕ: имя вашего канала вместо channel_name -->
+    </div>
+  </section>
+
+</main>
+
+<footer>© <span id="year"></span> НАЗВАНИЕ, Томск</footer> <!-- ЗАМЕНИТЕ -->
+
+<script src="script.js"></script>
+</body>
+</html>
