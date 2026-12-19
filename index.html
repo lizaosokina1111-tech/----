@@ -12,7 +12,10 @@
 
 <!-- ШАПКА: название и меню -->
 <header class="top">
-  <a class="logo" href="#top">НАЗВАНИЕ</a> <!-- ЗАМЕНИТЕ -->
+  <a class="logo" href="#top" aria-label="TRUECRAFT — на главную">
+    <img class="logo-mark" src="images/logo.png" alt="Логотип TRUECRAFT">
+    <span class="logo-copy"><strong>TRUECRAFT</strong><small>ремонт и отделка</small></span>
+  </a>
   <nav>
     <a href="#services">Услуги</a>
     <a href="#calc">Расчёт</a>
@@ -28,9 +31,19 @@
   <!-- ГЛАВНЫЙ ЭКРАН -->
   <section class="hero" id="wall">
     <div class="paint" id="paint"></div> <!-- слой краски: им «перекрашивается» стена -->
+    <div class="hero-grid" aria-hidden="true"></div>
+    <div class="hero-shape shape-yellow" aria-hidden="true"></div>
+    <div class="hero-shape shape-pink" aria-hidden="true"></div>
+    <div class="hero-shape shape-blue" aria-hidden="true"></div>
     <div class="hero-inner">
-    <h1>Ремонт в Томске, который приятно показывать гостям</h1> <!-- ЗАМЕНИТЕ: главный заголовок -->
-    <p>Плитка, штукатурка, шпаклёвка, обои, покраска. Работаем только в Томске.</p> <!-- ЗАМЕНИТЕ -->
+    <span class="eyebrow">СВОЕЙ БРИГАДЫ · СВОЙ ПОДХОД</span>
+    <h1>Ремонт в Томске, который приятно показывать гостям</h1>
+    <p>Плитка, штукатурка, шпаклёвка, обои, покраска. Работаем только в Томске.</p>
+    <div class="hero-facts" aria-label="Преимущества">
+      <span><strong>20+</strong> лет опыта</span>
+      <span><strong>1 бригада</strong> на объекте</span>
+      <span><strong>Томск</strong> и область</span>
+    </div>
     <p>Выберите цвет стены:</p>
     <div class="swatches" id="swatches"></div> <!-- кружки цветов создаются в script.js -->
     <div class="buttons">
@@ -77,31 +90,86 @@
   </section>
 
   <!-- ПОРТФОЛИО: положите фото в папку images/ с такими же именами или поменяйте имена здесь -->
-  <section id="portfolio">
-    <h2>Наши работы</h2>
+  <section id="portfolio" class="portfolio-section">
+    <div class="section-heading">
+      <div>
+        <span class="eyebrow dark">ПРИМЕРЫ ОТДЕЛКИ</span>
+        <h2>Наши работы</h2>
+      </div>
+      <p>Фактура, цвет и аккуратная геометрия в одном интерьере.</p>
+    </div>
     <div class="gallery">
-      <figure><img src="images/work1.jpg" alt="Плитка в ванной" loading="lazy"><figcaption>Плитка в ванной</figcaption></figure>
-      <figure><img src="images/work2.jpg" alt="Штукатурка стен" loading="lazy"><figcaption>Штукатурка стен</figcaption></figure>
-      <figure><img src="images/work3.jpg" alt="Покраска комнаты" loading="lazy"><figcaption>Покраска комнаты</figcaption></figure>
-      <figure><img src="images/work4.jpg" alt="Обои в спальне" loading="lazy"><figcaption>Обои в спальне</figcaption></figure>
-      <figure><img src="images/work5.jpg" alt="Косметический ремонт" loading="lazy"><figcaption>Косметический ремонт</figcaption></figure>
-      <figure><img src="images/work6.jpg" alt="Декоративная штукатурка" loading="lazy"><figcaption>Декоративная штукатурка</figcaption></figure>
-      <!-- Нужна ещё работа? Скопируйте любую строку <figure>…</figure> и поменяйте имя файла и подпись -->
+      <figure class="room-card tile-room">
+        <div class="room-art" aria-hidden="true"><i></i><b></b><span></span></div>
+        <figcaption><strong>Плитка в ванной</strong><small>геометрия и швы</small></figcaption>
+      </figure>
+      <figure class="room-card plaster-room">
+        <div class="room-art" aria-hidden="true"><i></i><b></b><span></span></div>
+        <figcaption><strong>Штукатурка стен</strong><small>ровная текстура</small></figcaption>
+      </figure>
+      <figure class="room-card paint-room">
+        <div class="room-art" aria-hidden="true"><i></i><b></b><span></span></div>
+        <figcaption><strong>Покраска комнаты</strong><small>цветовые акценты</small></figcaption>
+      </figure>
+      <figure class="room-card wallpaper-room">
+        <div class="room-art" aria-hidden="true"><i></i><b></b><span></span></div>
+        <figcaption><strong>Обои в спальне</strong><small>аккуратный рисунок</small></figcaption>
+      </figure>
+      <figure class="room-card renovation-room">
+        <div class="room-art" aria-hidden="true"><i></i><b></b><span></span></div>
+        <figcaption><strong>Косметический ремонт</strong><small>чистые линии</small></figcaption>
+      </figure>
+      <figure class="room-card decor-room">
+        <div class="room-art" aria-hidden="true"><i></i><b></b><span></span></div>
+        <figcaption><strong>Декоративная штукатурка</strong><small>фактура и свет</small></figcaption>
+      </figure>
     </div>
   </section>
 
   <!-- ДЕКОРАТИВНАЯ ШТУКАТУРКА И ДИЗАЙН -->
   <section id="decor" class="band pink">
-    <h2>Декоративная штукатурка и подбор отделки</h2>
-    <p>Делаем декоративную штукатурку. Помогу подобрать цвет, фактуру и сочетание материалов под ваш интерьер.</p> <!-- ЗАМЕНИТЕ: расскажите про себя и художественное образование -->
-    <p>Консультация по дизайну отделки: от 0 ₽.</p> <!-- ЗАМЕНИТЕ цену -->
+    <div class="decor-layout">
+      <div class="decor-copy">
+        <span class="eyebrow dark">ЦВЕТ · ФАКТУРА · СВЕТ</span>
+        <h2>Декоративная штукатурка и подбор отделки</h2>
+        <p>Декоративная отделка может полностью изменить ощущение комнаты: сделать её спокойнее, глубже, дороже или выразительнее. Но фактура должна смотреться гармонично не только в образце, а именно в вашем интерьере.</p>
+        <p>Подберём несколько решений с учётом цвета мебели и пола, направления света, размера помещения и вашего вкуса. Каждый вариант создаёт разный рельеф и по-разному работает при дневном и вечернем освещении.</p>
+        <div class="designer-note"><span aria-hidden="true">ART</span><p><strong>Дизайнер с художественным образованием</strong><br>Помогу найти правильный цвет, фактуру и масштаб узора — от тихого фона до яркого акцентного участка.</p></div>
+        <p class="decor-price"><strong>Консультация по дизайну отделки</strong><span>от 200 ₽</span></p>
+      </div>
+      <div class="texture-studio" aria-label="Современная палитра отделочных фактур">
+        <div class="texture-samples">
+          <article class="texture-card">
+            <div class="texture-surface"><img src="images/plaster-1.jpg" alt="Образец фактурной декоративной штукатурки"></div>
+          </article>
+          <article class="texture-card">
+            <div class="texture-surface"><img src="images/plaster-2.jpg" alt="Образец фактурной декоративной штукатурки"></div>
+          </article>
+          <article class="texture-card">
+            <div class="texture-surface"><img src="images/plaster-3.jpg" alt="Образец фактурной декоративной штукатурки"></div>
+          </article>
+        </div>
+      </div>
+    </div>
   </section>
 
   <!-- О НАС -->
   <section id="about">
-    <h2>О нас</h2>
-    <img class="portrait" src="images/team.jpg" alt="Наша команда"> <!-- ЗАМЕНИТЕ фото -->
-    <p>Меня зовут ИМЯ. Занимаюсь отделкой уже N лет вместе с отцом. Берём и небольшой косметический ремонт, и полный ремонт под ключ.</p> <!-- ЗАМЕНИТЕ -->
+    <div class="about-layout">
+      <div class="about-visual" aria-label="Бригада отделочников">
+        <span class="about-frame"></span>
+        <span class="about-circle"></span>
+        <span class="about-block"></span>
+        <strong>20+</strong>
+        <small>лет опыта</small>
+      </div>
+      <div>
+        <span class="eyebrow dark">КОМАНДА TRUECRAFT</span>
+        <h2>О нас</h2>
+        <p>Мы — профессиональная частная бригада отделочников. Выполняем ремонтные и отделочные работы любой сложности.</p>
+        <p>Заключаем договор с заказчиком и предоставляем гарантию на выполненные работы. За каждый объект отвечает мастер на месте.</p>
+      </div>
+    </div>
   </section>
 
   <!-- КОНТАКТЫ --> 
@@ -119,7 +187,7 @@
 
 </main>
 
-<footer>© <span id="year"></span> НАЗВАНИЕ, Томск</footer> <!-- ЗАМЕНИТЕ -->
+<footer>© <span id="year"></span> TrueCraft, Томск</footer>
 
 <script src="script.js"></script>
 </body>

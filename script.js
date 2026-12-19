@@ -14,10 +14,11 @@ const fmt = n => n.toLocaleString("ru-RU") + " ₽";
 
 // 1. Список услуг
 document.getElementById("service-list").innerHTML = SERVICES.map(s => `
-  <div class="row">
+  <article class="row service-card">
+    <span class="service-number" aria-hidden="true"></span>
     <div class="info">${s.name}<small>${s.desc}</small></div>
     <div class="price">от ${fmt(s.price)} / ${s.unit}</div>
-  </div>`).join("");
+  </article>`).join("");
 
 // 2. Калькулятор
 const calc = document.getElementById("calc-rows");
@@ -52,7 +53,7 @@ const COLORS = [
   { name: "Графит",  wall: "#2a2e33", on: "#ffffff", sofa: "#f6b8c8" },
 ];
 // ЗАМЕНИТЕ: что говорит диван, когда на него нажимают
-const PHRASES = ["Привет! Я Диван.", "Ой, щекотно!", "Ремонт? Я за!", "Позвоните нам :)", "Только не садитесь в обуви!"];
+const PHRASES = ["Привет! Я Диван.", "Ой, щекотно!", "За ремонт!", "Позвоните нам :)", "Только не садитесь в обуви!"];
 
 const hero = document.getElementById("wall");
 const paint = document.getElementById("paint");
